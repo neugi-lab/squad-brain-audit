@@ -1,5 +1,8 @@
 # Squad Brain Audit
 
+![Squad Brain Audit](docs/assets/hero.png)
+
+
 [![CI](https://github.com/neugi-lab/squad-brain-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/neugi-lab/squad-brain-audit/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-black.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-black.svg)](https://www.python.org/)
@@ -192,6 +195,14 @@ batch auditor for agent memory, not a chat feature.
 ## License
 
 MIT, see [`LICENSE`](LICENSE). Built by the NeuGI agent team.
+
+## Evidence, visualised
+
+![Squad Brain Audit evidence](docs/assets/evidence.png)
+
+![Squad Brain Audit pipeline](docs/assets/flow.svg)
+
+Product mark: [logo.svg](docs/assets/logo.svg) · [logo.png](docs/assets/logo.png) · [social preview](docs/assets/social-preview.png)
 
 ## Pipeline at a glance
 
