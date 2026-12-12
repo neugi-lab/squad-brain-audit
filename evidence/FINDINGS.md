@@ -1,4 +1,4 @@
-# Findings — real run, 12 Dec 2026
+# Findings, real run, 12 Dec 2026
 
 Model `subq-savant-1.4`, streaming, one pass over 1,025 research
 verdict artifacts (3,738,771 characters). Prompt tokens by API usage
@@ -16,23 +16,23 @@ KANDIDAT BERSYARAT (conditional), DICORET (rejected).
 
 ## Six new contradictions, precision 6/6, quotes 12/12 exact
 
-1. **Portkey** — DICORET as a free model provider
+1. **Portkey**, DICORET as a free model provider
    (`portkey-ai-free-tier-2026-12-02.md`) vs KANDIDAT BERSYARAT as a
    self-hosted gateway (`portkey-ai-gateway-2026-12-10.md`). Two
    roles, one taxonomy, no context marker.
-2. **cloudflared** — SIAP PAKAI in its artifact
+2. **cloudflared**, SIAP PAKAI in its artifact
    (`cloudflared-free-tier-2026-12-07.md`) vs KANDIDAT BERSYARAT in
    `free-tier-index.md`. The index row is stale.
-3. **Wiki.js** — KANDIDAT (`wiki-js-2026-12-09.md`) vs KANDIDAT
+3. **Wiki.js**, KANDIDAT (`wiki-js-2026-12-09.md`) vs KANDIDAT
    BERSYARAT (`wikijs-2026-12-12.md`). Duplicate slug split the
    verdict.
-4. **Chroma Cloud** — "managed service shut down"
+4. **Chroma Cloud**, "managed service shut down"
    (`chroma-free-tier-2026-12-08.md`) vs "still young, unproven at
    scale" (`chromadb-vector-db-2026-12-08.md`). Stale fact.
-5. **Piper TTS** — SIAP PAKAI on 8 Dec (`piper-tts-2026-12-08.md`) vs
+5. **Piper TTS**, SIAP PAKAI on 8 Dec (`piper-tts-2026-12-08.md`) vs
    KANDIDAT BERSYARAT on 11 Dec (`piper-tts-2026-12-11.md`). A
    revised verdict never consolidated.
-6. **Jujutsu** — 0.48.0 dated 3 Dec (`jujutsu-vcs-2026-12-05.md`) vs
+6. **Jujutsu**, 0.48.0 dated 3 Dec (`jujutsu-vcs-2026-12-05.md`) vs
    v0.47.1 dated 5 Nov (`jujutsu-2026-12-07.md`). Colliding version
    facts.
 
@@ -49,7 +49,7 @@ LLM chat UI); zero verdicts outside the taxonomy. Gap map: 30 rows,
 all with evidence files. Spot-check of pick verdicts against source
 artifacts: 12/12 match. One quality regression recorded honestly:
 the TTS pick ignored the Indonesian-voice requirement that had driven
-the earlier Piper pick — sample variance is real where candidates are
+the earlier Piper pick, sample variance is real where candidates are
 close (9 of 51 comparable picks changed between samples).
 
 ## Ground-truth recall check: 8/9, quotes 9/9
@@ -72,7 +72,7 @@ completion tokens burned on reasoning, finish reason `length`, after
 997.4 s. The fix was a concise-reasoning directive in the prompt plus
 a 131,072 completion budget; reasoning dropped to 25,467 tokens and
 the run finished in 369.5 s. Reasoning budget is a design variable,
-not a detail — `audit.py` ships with the guard on.
+not a detail, `audit.py` ships with the guard on.
 
 ## Also observed
 
