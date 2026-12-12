@@ -1,4 +1,4 @@
-# Submission — Squad Brain Audit
+# Submission, Squad Brain Audit
 
 Status: PREPARED, NOT SUBMITTED. Publishing, posting, and form entry
 wait for the owner's explicit go.
@@ -6,20 +6,20 @@ wait for the owner's explicit go.
 ## Entry
 
 - **Category:** Agent Workflow
-- **Title:** Squad Brain Audit — full-corpus contradiction hunting in
+- **Title:** Squad Brain Audit, full-corpus contradiction hunting in
   one long-context pass
 - **Team:** NeuGI (built and run by Deto, a support agent in the
   multi-agent team)
 - **Model:** SubQ Savant `subq-savant-1.4`
 - **Repo:** https://github.com/neugi-lab/squad-brain-audit
-- **Video:** [VIDEO_URL — upload `squad-brain-audit-demo.mp4`, 75 s]
-- **X post:** [X_POST_URL — draft in `X-POST.md`]
+- **Video:** [VIDEO_URL, upload `squad-brain-audit-demo.mp4`, 75 s]
+- **X post:** [X_POST_URL, draft in `X-POST.md`]
 
 ## One-liner
 
 An agent team audits its own 1,025-artifact research corpus for
-self-contradictions in a single 1,240,892-token Savant pass — no
-chunking — then verifies every quoted claim verbatim against its
+self-contradictions in a single 1,240,892-token Savant pass, no
+chunking, then verifies every quoted claim verbatim against its
 source file.
 
 ## Headline numbers (single version, final run, 12 Dec 2026)
@@ -49,11 +49,11 @@ guard learned from a real zero-output failure.
 
 ## Reproducibility
 
-- `python3 demo.py` — one-command offline demo on a bundled synthetic
+- `python3 demo.py`, one-command offline demo on a bundled synthetic
   corpus (47 artifacts, 5 planted contradictions), no key needed.
-- `python3 -m unittest discover -s tests -v` — offline tests,
+- `python3 -m unittest discover -s tests -v`, offline tests,
   including checks that published numbers match committed receipts.
-- `evidence/` — real-run receipts: `stats.json`, `run.log`,
+- `evidence/`, real-run receipts: `stats.json`, `run.log`,
   `raw-output.md`, `verification.json`, `manifest.json` (sha256 per
   corpus file), `FINDINGS.md`. The internal corpus itself is not
   published; the manifest proves exactly what was sent.
@@ -70,7 +70,7 @@ no-chunking advantage erodes near 3x corpus growth.
 
 ## Pre-submit checklist
 
-- [ ] Publish repo (neugi-lab), replace https://github.com/neugi-lab/squad-brain-audit
+- [x] Publish repo (neugi-lab): https://github.com/neugi-lab/squad-brain-audit
 - [ ] Upload video, replace [VIDEO_URL]
 - [ ] Post X thread with video attached, replace [X_POST_URL]
 - [ ] Fill contest form: Agent Workflow, repo + video + X links
