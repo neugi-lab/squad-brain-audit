@@ -1,0 +1,38 @@
+{
+  "mode": "full",
+  "version": "v2",
+  "started_utc": "20261212T072509Z",
+  "model": "subq-savant-1.4",
+  "files": 1025,
+  "corpus_chars": 3738771,
+  "prompt_chars": 3797423,
+  "est_prompt_tokens_chars_div_3p5": 1084978,
+  "first_file": "01-ai-yi-2026-12-01.md",
+  "last_file": "zulip-2026-12-09.md",
+  "meta": {
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1240892,
+      "completion_tokens": 33007,
+      "total_tokens": 1273899,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 25467
+      }
+    },
+    "chunks": 6350,
+    "empty_choice_chunks": 1,
+    "http_status": 200,
+    "elapsed_s": 369.5,
+    "ttft_s": 301.0
+  },
+  "output_chars": 22035,
+  "reasoning_chars": 97498,
+  "canaries_found": {
+    "start": true,
+    "mid": true,
+    "end": true
+  }
+}

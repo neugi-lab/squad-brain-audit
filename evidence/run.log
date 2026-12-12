@@ -1,0 +1,7 @@
+[2026-12-12T07:25:09.064592+00:00] key loaded, model=subq-savant-1.4, base=https://api.subq.ai/v1
+[2026-12-12T07:25:09.696514+00:00] corpus: 1025 files, 3738771 chars, est ~1,068,220 tokens (chars/3.5), spec=v2
+[2026-12-12T07:25:09.872382+00:00] secret-scan: allowlisted hit pattern#4 in gitleaks-secret-scanner-2026-12-06.md
+[2026-12-12T07:25:10.227794+00:00] secret-scan clean (allowlisted false positives only)
+[2026-12-12T07:30:11.574584+00:00] first content token after 301.0s
+[2026-12-12T07:31:20.125541+00:00] done: output 22035 chars, reasoning 97498 chars, finish=stop, usage={'prompt_tokens': 1240892, 'completion_tokens': 33007, 'total_tokens': 1273899, 'prompt_tokens_details': {'cached_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 25467}}, elapsed=369.5s, canaries={'start': True, 'mid': True, 'end': True}
+[2026-12-12T07:31:20.125607+00:00] run_dir=runs/20261212T072509Z

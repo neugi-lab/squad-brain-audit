@@ -1,0 +1,199 @@
+{
+  "total": 6,
+  "confirmed": 6,
+  "claims": [
+    {
+      "id": "K1",
+      "title": "Portkey: DICORET vs KANDIDAT BERSYARAT untuk produk yang sama",
+      "checks": [
+        {
+          "file": "portkey-ai-free-tier-2026-12-02.md",
+          "quote": "## Verdict: DICORET",
+          "status": "exact"
+        },
+        {
+          "file": "portkey-ai-gateway-2026-12-10.md",
+          "quote": "## Verdict: KANDIDAT BERSYARAT",
+          "status": "exact"
+        }
+      ],
+      "confirmed": true
+    },
+    {
+      "id": "K2",
+      "title": "Cloudflare Tunnel/cloudflared: verdict file vs indeks tidak sama",
+      "checks": [
+        {
+          "file": "cloudflared-free-tier-2026-12-07.md",
+          "quote": "## Verdict: SIAP PAKAI",
+          "status": "exact"
+        },
+        {
+          "file": "free-tier-index.md",
+          "quote": "| cloudflared | KANDIDAT BERSYARAT |",
+          "status": "exact"
+        }
+      ],
+      "confirmed": true
+    },
+    {
+      "id": "K3",
+      "title": "Wiki.js: KANDIDAT vs KANDIDAT BERSYARAT",
+      "checks": [
+        {
+          "file": "wiki-js-2026-12-09.md",
+          "quote": "## Verdict: KANDIDAT (gratis penuh, tanpa paywall)",
+          "status": "exact"
+        },
+        {
+          "file": "wikijs-2026-12-12.md",
+          "quote": "Verdict: KANDIDAT BERSYARAT",
+          "status": "exact"
+        }
+      ],
+      "confirmed": true
+    },
+    {
+      "id": "K4",
+      "title": "Chroma Cloud: dimatikan vs masih ada",
+      "checks": [
+        {
+          "file": "chroma-free-tier-2026-12-08.md",
+          "quote": "Chroma Cloud (managed): DICORET — layanan dimatikan.",
+          "status": "exact"
+        },
+        {
+          "file": "chromadb-vector-db-2026-12-08.md",
+          "quote": "Chroma Cloud masih muda, belum terbukti di skala masif",
+          "status": "exact"
+        }
+      ],
+      "confirmed": true
+    },
+    {
+      "id": "K5",
+      "title": "Piper TTS: SIAP PAKAI vs KANDIDAT BERSYARAT",
+      "checks": [
+        {
+          "file": "piper-tts-2026-12-08.md",
+          "quote": "Verdict: **SIAP PAKAI** (dengan catatan lisensi suara + maintenance tipis)",
+          "status": "exact"
+        },
+        {
+          "file": "piper-tts-2026-12-11.md",
+          "quote": "## Verdict: KANDIDAT BERSYARAT",
+          "status": "exact"
+        }
+      ],
+      "confirmed": true
+    },
+    {
+      "id": "K6",
+      "title": "Jujutsu (jj): angka versi bertabrakan",
+      "checks": [
+        {
+          "file": "jujutsu-vcs-2026-12-05.md",
+          "quote": "0.48.0 (3 Des 2026)",
+          "status": "exact"
+        },
+        {
+          "file": "jujutsu-2026-12-07.md",
+          "quote": "v0.47.1 (5 Nov 2026)",
+          "status": "exact"
+        }
+      ],
+      "confirmed": true
+    }
+  ],
+  "pick_table": {
+    "rows": 56,
+    "rows_with_evidence_file": 56,
+    "rows_without_evidence_file": [],
+    "non_taxonomy_verdicts": [],
+    "required_clusters_missing": []
+  },
+  "gap_map": {
+    "rows": 30,
+    "rows_without_evidence_file": []
+  },
+  "correction_status": {
+    "present": true,
+    "rows": 9,
+    "status_correct": 8,
+    "status_total": 9,
+    "items": [
+      {
+        "item": "ionos",
+        "expected": "SELESAI",
+        "model_status": "SELESAI",
+        "correct": true,
+        "quote_status": "exact",
+        "file": "koreksi-9-verdict-basi-changelog-2026-12-12.md"
+      },
+      {
+        "item": "north mini",
+        "expected": "SELESAI",
+        "model_status": "SELESAI",
+        "correct": true,
+        "quote_status": "exact",
+        "file": "openrouter-cohere-reconciliation-2026-11-27.md"
+      },
+      {
+        "item": "command a",
+        "expected": "SELESAI",
+        "model_status": "SELESAI",
+        "correct": true,
+        "quote_status": "exact",
+        "file": "cohere-command-a-plus-free-correction-2026-12-02.md"
+      },
+      {
+        "item": "kaggle",
+        "expected": "SELESAI",
+        "model_status": "SELESAI",
+        "correct": true,
+        "quote_status": "exact",
+        "file": "kaggle-tos-public-server-2026-12-01.md"
+      },
+      {
+        "item": "kokoro",
+        "expected": "SELESAI",
+        "model_status": "SELESAI",
+        "correct": true,
+        "quote_status": "exact",
+        "file": "kokoro-tts-2026-12-11.md"
+      },
+      {
+        "item": "colab",
+        "expected": "BEDA KONTEKS",
+        "model_status": "BEDA KONTEKS",
+        "correct": true,
+        "quote_status": "exact",
+        "file": "koreksi-9-verdict-basi-changelog-2026-12-12.md"
+      },
+      {
+        "item": "vercel",
+        "expected": "PERLU VERIFIKASI ULANG",
+        "model_status": "PERLU VERIFIKASI ULANG",
+        "correct": true,
+        "quote_status": "exact",
+        "file": "vercel-serverless-timeout-archive-2026-12-07.md"
+      },
+      {
+        "item": "audiobookshelf",
+        "expected": "SELESAI",
+        "model_status": "MASIH KONTRADIKSI",
+        "correct": false,
+        "quote_status": "exact",
+        "file": "audiobookshelf-audiobook-server-2026-12-09.md"
+      },
+      {
+        "item": "anythingllm",
+        "expected": "SELESAI",
+        "model_status": "SELESAI",
+        "correct": true,
+        "quote_status": "exact",
+        "file": "anythingllm-free-tier-2026-12-08.md"
+      }
+    ]
+  }
+}
