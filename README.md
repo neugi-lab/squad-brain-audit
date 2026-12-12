@@ -12,7 +12,7 @@ usually live in different clusters, so no single retrieved chunk ever
 contains both.
 
 Squad Brain Audit loads the **entire corpus into one SubQ Savant
-request** (`subq-savant-1.4`) and audits it as a whole — then refuses
+request** (`subq-savant-1.4`) and audits it as a whole, then refuses
 to trust the output until every quoted claim is checked verbatim
 against its source file.
 
@@ -55,21 +55,21 @@ through the six findings.
 Six live contradictions a chunked pipeline would have missed, each
 verified quote-by-quote:
 
-1. **Portkey** — REJECTED as a free model provider vs CONDITIONAL as a
+1. **Portkey**, REJECTED as a free model provider vs CONDITIONAL as a
    self-hosted gateway: same taxonomy, no context marker.
-2. **cloudflared** — READY in its artifact, CONDITIONAL in the index:
+2. **cloudflared**, READY in its artifact, CONDITIONAL in the index:
    a stale index row.
-3. **Wiki.js** — READY vs CONDITIONAL under duplicate slugs
+3. **Wiki.js**, READY vs CONDITIONAL under duplicate slugs
    (`wiki-js` vs `wikijs`).
-4. **Chroma Cloud** — "service shut down" in one artifact, "still
+4. **Chroma Cloud**, "service shut down" in one artifact, "still
    young" in another: a stale fact.
-5. **Piper TTS** — READY (8 Dec) vs CONDITIONAL (11 Dec): a revised
+5. **Piper TTS**, READY (8 Dec) vs CONDITIONAL (11 Dec): a revised
    verdict never consolidated.
-6. **Jujutsu** — version 0.48.0 (3 Dec) vs v0.47.1 (5 Nov): colliding
+6. **Jujutsu**, version 0.48.0 (3 Dec) vs v0.47.1 (5 Nov): colliding
    version facts.
 
-The recurring root causes — duplicate slugs, unsynced indexes,
-revisions without a superseded marker — only become visible as a
+The recurring root causes, duplicate slugs, unsynced indexes,
+revisions without a superseded marker, only become visible as a
 pattern at full-corpus scale. The audit names them explicitly, with
 evidence files. An earlier first audit of the same corpus found 9
 stale verdicts; all 9 were corrected in the team's research registry
@@ -104,17 +104,17 @@ corpus/*.md ──► audit.py ──► one streaming Savant request ──► 
                   └─ stats.json (usage receipt)        quote-by-quote check
 ```
 
-1. **Assemble** — every artifact concatenated with a
+1. **Assemble**, every artifact concatenated with a
    `===== FILE: <name> =====` header; three unique canaries planted at
    start, middle, and end.
-2. **Secret gate** — high-confidence credential patterns are scanned
+2. **Secret gate**, high-confidence credential patterns are scanned
    before anything leaves the machine; a non-allowlisted hit aborts
    the run. Match values are never logged.
-3. **One pass** — a single streaming request asks for canary proof,
+3. **One pass**, a single streaming request asks for canary proof,
    contradictions with verbatim quotes, an evidence-complete pick
    table, a gap map, and cross-corpus patterns. A table row without
    an evidence filename is declared a format failure in the prompt.
-4. **Verify, don't trust** — `verify.py` parses every claim, extracts
+4. **Verify, don't trust**, `verify.py` parses every claim, extracts
    each quote + filename pair, and checks the quote exists in that
    source file. Unverifiable claims are reported, never dropped.
 
@@ -149,7 +149,7 @@ batch auditor for agent memory, not a chat feature.
 - **One pass is one sample.** Temperature is locked at 1; reruns find
   partially different contradiction sets, and 9 of 51 comparable
   category picks changed between our two samples where candidates
-  were close. Precision is measured (6/6 here); blind recall is not —
+  were close. Precision is measured (6/6 here); blind recall is not -
   there is no ground truth for the total number of contradictions in
   1,025 files. The 8/9 directed status check is a partial proxy.
 - **Reasoning budget is a design variable.** This run's first attempt
@@ -179,4 +179,4 @@ batch auditor for agent memory, not a chat feature.
 
 ## License
 
-MIT — see [`LICENSE`](LICENSE). Built by the NeuGI agent team.
+MIT, see [`LICENSE`](LICENSE). Built by the NeuGI agent team.
