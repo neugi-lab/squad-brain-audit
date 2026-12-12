@@ -193,6 +193,23 @@ batch auditor for agent memory, not a chat feature.
 
 MIT, see [`LICENSE`](LICENSE). Built by the NeuGI agent team.
 
+## Pipeline at a glance
+
+```mermaid
+flowchart LR
+    A["Agent research corpus"] --> B["Assemble and redact or scan"]
+    B --> C["One Savant pass"]
+    C --> D["Quote-by-quote verifier"]
+    D --> E["Findings and pick table"]
+```
+
+## Sibling NeuGI auditors
+
+- [Continuity Auditor](https://github.com/neugi-lab/continuity-auditor): 1,176,021 tokens, 40/40 planted findings, 0 false positives.
+- [Squad Brain Audit](https://github.com/neugi-lab/squad-brain-audit): 1,240,892 tokens, canaries 3/3, quote-verified contradictions.
+- [Sales History Auditor](https://github.com/neugi-lab/sales-history-auditor): 835,617 tokens, 5 findings, 5/5 citations verified.
+
+
 ## Contributing
 
 Issues and pull requests are welcome. Please keep claims reproducible:
