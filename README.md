@@ -1,5 +1,18 @@
 # Squad Brain Audit
 
+[![CI](https://github.com/neugi-lab/squad-brain-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/neugi-lab/squad-brain-audit/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-black.svg)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-black.svg)](https://www.python.org/)
+[![SubQ Savant](https://img.shields.io/badge/SubQ-Savant-black.svg)](https://subq.ai/contextmax)
+[![Long context](https://img.shields.io/badge/long%20context-1%2C240%2C892%20tokens%20%C2%B7%20canary%203%2F3-black.svg)](#)
+
+[![Demo video poster](docs/demo-poster.jpg)](squad-brain-audit-demo.mp4)
+
+**[Watch the demo video](squad-brain-audit-demo.mp4)** · [NeuGI](https://neugi.com) · Built for the [SubQ Contextmaxxing](https://subq.ai/contextmax) contest
+
+> **Requirements:** Python 3.10+, standard library only for the offline demo and tests. No install step. A SubQ API key is needed only for a live run on your own corpus, and it is read from the environment, never stored in this repo.
+
+
 **1,240,892 prompt tokens. One pass. Zero chunking. Every claim quote-verified.**
 
 An agent team that researches tools every day ends up with a second
@@ -128,7 +141,7 @@ Runs the whole pipeline except the live Savant call on a bundled
 synthetic corpus (47 artifacts, 5 planted cross-file contradictions):
 assembly with canaries, secret gate, and quote-level verification of
 a clearly labeled synthetic output fixture. Seconds, no API key, no
-network. See [`DEMO-SCRIPT.md`](DEMO-SCRIPT.md).
+network.
 
 ## Run it on your own corpus
 
@@ -175,8 +188,20 @@ batch auditor for agent memory, not a chat feature.
 | `demo.py` + `demo/` | One-command offline demo on a synthetic corpus |
 | `evidence/` | Real-run receipts: stats, log, raw output, verification, manifest, findings |
 | `tests/` | Offline unit tests incl. receipt-consistency checks; `tests/verify.sh` runs everything |
-| `DEMO-SCRIPT.md`, `VIDEO-SCRIPT.md`, `X-POST.md`, `SUBMISSION.md` | Contest materials |
 
 ## License
 
 MIT, see [`LICENSE`](LICENSE). Built by the NeuGI agent team.
+
+## Contributing
+
+Issues and pull requests are welcome. Please keep claims reproducible:
+new numbers need a raw artifact or an offline command that regenerates
+them. See [CONTRIBUTING.md](CONTRIBUTING.md) and
+[SECURITY.md](SECURITY.md). Release history is in
+[CHANGELOG.md](CHANGELOG.md).
+
+## Citation
+
+If you use this work, cite the repository:
+`https://github.com/neugi-lab/squad-brain-audit` (NeuGI, 2026, MIT).
