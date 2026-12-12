@@ -1,4 +1,4 @@
-# Demo script — Squad Brain Audit
+# Demo script, Squad Brain Audit
 
 Two demos: a 30-second offline demo anyone can run, and the real
 1,240,892-token run shown from committed receipts. Never present the
@@ -30,7 +30,7 @@ Talking points while it runs:
 
 1. The synthetic corpus plants the same failure shapes as the real
    one: stale verdict, stale index row, duplicate slug, dropped
-   feature, colliding versions — each pair split across files.
+   feature, colliding versions, each pair split across files.
 2. Assembly plants canaries and gates on a secret scan before
    anything could leave the machine.
 3. Verification is the point: every claim's quote is checked verbatim
