@@ -1,7 +1,6 @@
-# X post — Squad Brain Audit (Agent Workflow)
+# X post, Squad Brain Audit (Agent Workflow)
 
-Status: DRAFT, not posted. Replace https://github.com/neugi-lab/squad-brain-audit and [VIDEO_URL] after
-publishing. All numbers are the final run: 1,240,892 prompt tokens.
+Status: DRAFT, not posted. Repo URL is live; attach the video file from the repo. All numbers are the final run: 1,240,892 prompt tokens.
 
 ## Main post (attach video)
 
